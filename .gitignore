@@ -1,0 +1,46 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv
+.env
+
+# Node/npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Env / secrets
+.env.*
+all-dex.env
+env.*
+*.key
+*.pem
+
+# SDK / generated assets
+bags-sdk-repo/
+bags-sdk/
+*.tsbuildinfo
+
+# Build / reports
+dist/
+build/
+out/
+reports/
+
+# Logs / caches
+.cache/
+*.log
+*.tmp
+*.pid
+*.seed
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

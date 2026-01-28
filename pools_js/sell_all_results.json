@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-01-22T01:53:55.647Z",
+  "wallet": "x6oHLhbJ1skZMW2vV2YhfQg8hay9H418jGbsbJFYPE4",
+  "solBefore": 1.115396412,
+  "solAfter": 1.169830878,
+  "results": [
+    {
+      "mint": "H4BkrDtUtUvq55LMR7DJjJemBCHFRKRLQwTzEHTsbbpj",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "success": true,
+      "signature": "27d747o1dE3HQBQ2Nt9y618Pi6L2oU3pdoeDNbxtnYBxW5xBLx7PZeibyVmP1MkXAE8DDoqh65u9aVMrX5WZ5xxQ",
+      "solReceived": 0.000096494,
+      "priceImpact": "0"
+    },
+    {
+      "mint": "CxzDatgkviG6wd2VVGEJPaGDcpJC6uDFdq7vma94UmwA",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "HjRFLAkuHwstnxD9fBwG29P9kpSD4XZZrJbxdTvBmewa",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "success": true,
+      "signature": "4E5385yiHBgYph4F9R4PtzbSzL8yhaDQ1e1V4yAhfnoACmmfRAAgDtccrgS5uT94dqv7VZamnjCaewB69hRA8pbF",
+      "solReceived": 0.050718186,
+      "priceImpact": "0"
+    },
+    {
+      "mint": "9j6VR2aKPr5peptCtFyS7H2dmN2YXfTpmhx4XXwNsvnQ",
+      "success": true,
+      "signature": "39Z2VbSRieFtwAV3JK2XNmhUXogYFGRttohUy4FYuuV2UuUBZqpoZJmzA74AmHgmiuabgnoZjKWNSeZ4YYDyRGz6",
+      "solReceived": 0.000142072,
+      "priceImpact": "0.0629724787177724005151972315"
+    },
+    {
+      "mint": "GPyfPP8t4gqLpVr2QeY8yk7DPD6rM4kz9NPgvX7Hmjyr",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "AGKxJfq4o2ZRUKafAnqKfvcH48PyLWaBCqW7kVAQEfKY",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "vt1V64bqCAmBzLQsddNNirjbEqSjoizctvS8pekDnmL",
+      "success": false,
+      "error": "Request failed with status 500"
+    },
+    {
+      "mint": "QF53Uprz4CK1AeWpk3fhLyARqek6C3XwTwQLRvZpump",
+      "success": true,
+      "signature": "32j9K6R68Ti6Hmdycst2bcBhAG6Lq5udAHmrKcdDJuJg1JxSuUUrULfLgBuAJeq9gUNy1hxjTUThWbXWAydQTnAq",
+      "solReceived": 0.002967051,
+      "priceImpact": "0"
+    }
+  ]
+}

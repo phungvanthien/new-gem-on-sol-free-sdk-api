@@ -1,0 +1,338 @@
+[
+  {
+    "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+    "uiAmount": 6.385485,
+    "decimals": 6,
+    "rawAmount": "6385485",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "50181117"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 30
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "H4BkrDtUtUvq55LMR7DJjJemBCHFRKRLQwTzEHTsbbpj",
+    "uiAmount": 27200.258525,
+    "decimals": 6,
+    "rawAmount": "27200258525",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "52058097"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 3
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "5P1rduzUtqN1bhfsyhkdUfbCh2V4HsJ1rwUvpJKQJ6xf",
+    "uiAmount": 12632.054571,
+    "decimals": 6,
+    "rawAmount": "12632054571",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "1506616"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 3
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "6ttrgMtvPiskX7fXhTKMGSG35bmMQgyrMF9jFjdjP4cq",
+    "uiAmount": 17502.640181,
+    "decimals": 6,
+    "rawAmount": "17502640181",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "1583909"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "8YtUpvq2YygayU2JccKyyYCXnhLU13ghU358Yr8EGJJ1",
+    "uiAmount": 39601.367458,
+    "decimals": 6,
+    "rawAmount": "39601367458",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "1808"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "CxzDatgkviG6wd2VVGEJPaGDcpJC6uDFdq7vma94UmwA",
+    "uiAmount": 1027861.902623,
+    "decimals": 6,
+    "rawAmount": "1027861902623",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": false,
+      "error": "Could not find any route"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": false,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "HjRFLAkuHwstnxD9fBwG29P9kpSD4XZZrJbxdTvBmewa",
+    "uiAmount": 22647.432431,
+    "decimals": 6,
+    "rawAmount": "22647432431",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": false,
+      "error": "The route plan does not consume all the amount, please lower your amount"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": false,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "EoGv8oHBEjTCVvPhDMbnMAFnjS8VBy3JmBV1UjiZXq7R",
+    "uiAmount": 6184.013388,
+    "decimals": 6,
+    "rawAmount": "6184013388",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "206"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "DZR4HLpApsmHafot59kw21xrnrDTtDgHpG2JcyL8vg5t",
+    "uiAmount": 180184.976603,
+    "decimals": 6,
+    "rawAmount": "180184976603",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "81769473"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "AYi4J3iyzC1cbPSzZ8P3t9Qh7caJNcSLDGupQJG7udQX",
+    "uiAmount": 42260.048521776,
+    "decimals": 9,
+    "rawAmount": "42260048521776",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "24630049"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "GPyfPP8t4gqLpVr2QeY8yk7DPD6rM4kz9NPgvX7Hmjyr",
+    "uiAmount": 205427.584669,
+    "decimals": 6,
+    "rawAmount": "205427584669",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": false,
+      "error": "Could not find any route"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": false,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "9JhsBdrFt3Gp2iPgX9EBk16LySQhEU3GJx9cFZ4U99pn",
+    "uiAmount": 806693685.092462,
+    "decimals": 6,
+    "rawAmount": "806693685092462",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "47073297"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "AGKxJfq4o2ZRUKafAnqKfvcH48PyLWaBCqW7kVAQEfKY",
+    "uiAmount": 38917.218373,
+    "decimals": 6,
+    "rawAmount": "38917218373",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": false,
+      "error": "Could not find any route"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "jfbsWy3uvx52VFyPcG9p26KHEMzXx18EbtE39Syib7n",
+    "uiAmount": 6643.233262,
+    "decimals": 6,
+    "rawAmount": "6643233262",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "88886154"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "2qZcuJsPP1M92b5QNNFezP7LGbZCQ7pUY8NS4du7svZV",
+    "uiAmount": 6411.842951,
+    "decimals": 6,
+    "rawAmount": "6411842951",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "187"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 2
+    },
+    "birdeye": null,
+    "poolAddress": null
+  },
+  {
+    "mint": "6apCzpg6nEuodeg9VTMswH9HzsQH7E6F5WaDHjFzEkgX",
+    "uiAmount": 2108.042765,
+    "decimals": 6,
+    "rawAmount": "2108042765",
+    "jupiterV6": {
+      "success": false,
+      "error": "fetch failed"
+    },
+    "jupiterLite": {
+      "success": true,
+      "outAmount": "33810798"
+    },
+    "dexscreener": {
+      "success": true,
+      "hasLiquidity": true,
+      "pairs": 1
+    },
+    "birdeye": null,
+    "poolAddress": null
+  }
+]

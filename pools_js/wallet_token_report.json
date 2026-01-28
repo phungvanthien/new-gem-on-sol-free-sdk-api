@@ -1,0 +1,124 @@
+{
+  "wallet": "x6oHLhbJ1skZMW2vV2YhfQg8hay9H418jGbsbJFYPE4",
+  "timestamp": "2026-01-20T16:52:39.441Z",
+  "solBalance": 0.003030142,
+  "solUsdValue": 0.38367658004,
+  "tokens": [
+    {
+      "mint": "9JhsBdrFt3Gp2iPgX9EBk16LySQhEU3GJx9cFZ4U99pn",
+      "symbol": "9JhsBdrF...",
+      "balance": 806693685.092462,
+      "usdValue": 34.437753416597204,
+      "solValue": 0.27197720278468807
+    },
+    {
+      "mint": "CxzDatgkviG6wd2VVGEJPaGDcpJC6uDFdq7vma94UmwA",
+      "symbol": "CxzDatgk...",
+      "balance": 1027861.902623,
+      "usdValue": 13.35192611507277,
+      "solValue": 0.10544879256888935
+    },
+    {
+      "mint": "GPyfPP8t4gqLpVr2QeY8yk7DPD6rM4kz9NPgvX7Hmjyr",
+      "symbol": "GPyfPP8t...",
+      "balance": 205427.584669,
+      "usdValue": 7.500161116265191,
+      "solValue": 0.05923362119937759
+    },
+    {
+      "mint": "6ttrgMtvPiskX7fXhTKMGSG35bmMQgyrMF9jFjdjP4cq",
+      "symbol": "6ttrgMtv...",
+      "balance": 17502.640181,
+      "usdValue": 7.330105707802799,
+      "solValue": 0.0578905836977002
+    },
+    {
+      "mint": "AGKxJfq4o2ZRUKafAnqKfvcH48PyLWaBCqW7kVAQEfKY",
+      "symbol": "AGKxJfq4...",
+      "balance": 38917.218373,
+      "usdValue": 6.9739655324416,
+      "solValue": 0.05507791448777128
+    },
+    {
+      "mint": "jfbsWy3uvx52VFyPcG9p26KHEMzXx18EbtE39Syib7n",
+      "symbol": "jfbsWy3u...",
+      "balance": 6643.233262,
+      "usdValue": 6.869103192908,
+      "solValue": 0.05424974879883115
+    },
+    {
+      "mint": "DZR4HLpApsmHafot59kw21xrnrDTtDgHpG2JcyL8vg5t",
+      "symbol": "DZR4HLpA...",
+      "balance": 180184.976603,
+      "usdValue": 6.827208763487669,
+      "solValue": 0.053918881404893926
+    },
+    {
+      "mint": "AYi4J3iyzC1cbPSzZ8P3t9Qh7caJNcSLDGupQJG7udQX",
+      "symbol": "AYi4J3iy...",
+      "balance": 42260.048521776,
+      "usdValue": 6.8249978362668235,
+      "solValue": 0.053901420283263494
+    },
+    {
+      "mint": "H4BkrDtUtUvq55LMR7DJjJemBCHFRKRLQwTzEHTsbbpj",
+      "symbol": "H4BkrDtU...",
+      "balance": 27200.258525,
+      "usdValue": 6.413820960195,
+      "solValue": 0.05065409066652188
+    },
+    {
+      "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+      "symbol": "USD1ttGY...",
+      "balance": 6.385485,
+      "usdValue": 6.376545321,
+      "solValue": 0.05035970084504818
+    },
+    {
+      "mint": "HjRFLAkuHwstnxD9fBwG29P9kpSD4XZZrJbxdTvBmewa",
+      "symbol": "HjRFLAku...",
+      "balance": 22647.432431,
+      "usdValue": 6.3503400536524,
+      "solValue": 0.050152740907063655
+    },
+    {
+      "mint": "5P1rduzUtqN1bhfsyhkdUfbCh2V4HsJ1rwUvpJKQJ6xf",
+      "symbol": "5P1rduzU...",
+      "balance": 12632.054571,
+      "usdValue": 6.2617094508447,
+      "solValue": 0.04945276773688754
+    },
+    {
+      "mint": "6apCzpg6nEuodeg9VTMswH9HzsQH7E6F5WaDHjFzEkgX",
+      "symbol": "6apCzpg6...",
+      "balance": 2108.042765,
+      "usdValue": 4.0853868785700005,
+      "solValue": 0.03226494138816933
+    },
+    {
+      "mint": "8YtUpvq2YygayU2JccKyyYCXnhLU13ghU358Yr8EGJJ1",
+      "symbol": "8YtUpvq2...",
+      "balance": 39601.367458,
+      "usdValue": 0.000278160005024992,
+      "solValue": 0.000002196809390499068
+    },
+    {
+      "mint": "EoGv8oHBEjTCVvPhDMbnMAFnjS8VBy3JmBV1UjiZXq7R",
+      "symbol": "EoGv8oHB...",
+      "balance": 6184.013388,
+      "usdValue": 0.000035292164405316,
+      "solValue": 2.7872503874045175e-7
+    },
+    {
+      "mint": "2qZcuJsPP1M92b5QNNFezP7LGbZCQ7pUY8NS4du7svZV",
+      "symbol": "2qZcuJsP...",
+      "balance": 6411.842951,
+      "usdValue": 0.000026686090362062002,
+      "solValue": 2.1075730818245144e-7
+    }
+  ],
+  "totalTokenUsdValue": 119.60336448336396,
+  "totalTokenSolValue": 0.944585093060843,
+  "totalPortfolioUsdValue": 119.98704106340396,
+  "totalPortfolioSolValue": 0.947615235060843
+}
